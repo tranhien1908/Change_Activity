@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Chuyen_Activity</string>
+
+    <!-- Mô tả nút -->
+    <string name="desc_back_button">Nút quay lại</string>
+    <string name="desc_setting_button">Nút cài đặt</string>
+    <string name="desc_user_avatar">Ảnh đại diện người dùng</string>
+
+    <!-- Dữ liệu hiển thị -->
+    <string name="profile_name">Profile Name</string>
+    <string name="email">✉️ Email: mail@email.com</string>
+    <string name="phone">📞 Phone: +84 999 555 222</string>
+    <string name="skype">💬 Skype: me007</string>
+    <string name="web">🌐 Web: mywebsite.com</string>
+</resources>

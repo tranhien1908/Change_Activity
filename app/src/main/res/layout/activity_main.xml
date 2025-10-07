@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <ImageView
+        android:src="@drawable/ic_user"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:text="Welcome Back!"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/txtUser"
+        android:hint="Username"
+        android:inputType="textPersonName"
+        android:layout_width="250dp"
+        android:layout_height="48dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext"
+        android:drawableLeft="@drawable/ic_person"
+        android:textColor="#fff"
+        android:textColorHint="#CCCCCC"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/txtPass"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_width="250dp"
+        android:layout_height="48dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext"
+        android:drawableLeft="@drawable/ic_lock"
+        android:textColor="#fff"
+        android:textColorHint="#CCCCCC"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="LOGIN ME"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#FF9800"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+</LinearLayout>
